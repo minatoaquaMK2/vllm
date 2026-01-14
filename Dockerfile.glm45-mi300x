@@ -1,7 +1,7 @@
 # Dockerfile for serving GLM 4.5 on AMD MI300X
 # Based on the manual steps from glm_guide.md
 
-FROM rocm/vllm-dev:nightly
+FROM rocm/vllm-dev:nightly_main_20251229
 
 # Set environment variables
 ENV SHELL=/bin/bash
